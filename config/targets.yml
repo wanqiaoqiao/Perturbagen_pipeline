@@ -1,0 +1,22 @@
+# Target profile for prioritizing perturbagens for iPSC work.
+#
+# Edit these lists to tune downstream filtering and scoring.
+cell_context:
+  primary_system: iPSC
+  preferred_assays:
+    - viability
+    - differentiation
+    - gene_expression
+
+targets_of_interest: []
+
+exclude:
+  max_toxicity_flag: high
+  deprecated_compounds: true
+
+score_weights:
+  target_relevance: 0.35
+  stem_cell_evidence: 0.25
+  safety: 0.20
+  vendor_availability: 0.10
+  identifier_completeness: 0.10
