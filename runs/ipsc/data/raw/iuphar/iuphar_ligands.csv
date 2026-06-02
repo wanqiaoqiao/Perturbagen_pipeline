@@ -1,0 +1,319 @@
+ligand_id,ligand_name,ligand_type,abbreviation,inn,approval_source,approved,who_essential,withdrawn,antibacterial,immuno,malaria,labelled,radioactive
+1059,butyric acid,Metabolite,,,,False,False,False,False,True,False,False,False
+2642,Ro 41-5253,Synthetic organic,,,,False,False,False,False,False,False,False,False
+2647,Ro 40-6055,Synthetic organic,,,,False,False,False,False,False,False,False,False
+2816,UVI3003,Synthetic organic,,,,False,False,False,False,False,False,False,False
+4055,AC55649,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5062,TGF&beta;3,Peptide,,,,False,False,False,False,False,False,False,False
+5666,BI-2536,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5671,brivanib,Synthetic organic,,brivanib alaninate,,False,False,False,False,False,False,False,False
+5712,SU-14813,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5924,aloisine A,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5932,JNJ-7706621,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5933,AZD1480,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5943,Cdk/Crk inhibitor,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5947,Cdk1/5 inhibitor,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5955,compound 52 [PMID: 9677190],Synthetic organic,,,,False,False,False,False,False,False,False,False
+5962,dovitinib,Synthetic organic,,dovitinib,,False,False,False,False,False,False,False,False
+5992,JAK inhibitor I,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5993,JAK3 inhibitor II,Synthetic organic,,,,False,False,False,False,False,False,False,False
+5994,JAK3 inhibitor IV,Synthetic organic,,,,False,False,False,False,False,False,False,False
+6004,LY 294002,Synthetic organic,,,,False,False,False,False,False,False,False,False
+6007,MEK inhibitor II,Synthetic organic,,,,False,False,False,False,False,False,False,False
+6043,SU11652,Synthetic organic,,,,False,False,False,False,False,False,False,False
+6929,tideglusib,Synthetic organic,,tideglusib,,False,False,False,True,False,False,False,False
+6977,compound 19a [PMID: 24359159],Synthetic organic,,,,False,False,False,False,False,False,False,False
+7005,trichostatin A,Synthetic organic,TSA,,,False,False,False,False,False,False,False,False
+7008,mocetinostat,Synthetic organic,,mocetinostat,,False,False,False,False,False,False,False,False
+7010,ricolinostat,Synthetic organic,,ricolinostat,,False,False,False,False,False,False,False,False
+7018,bromo-deaza-SAH,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7033,molibresib,Synthetic organic,,molibresib,,False,False,False,False,True,False,False,False
+7034,apabetalone,Synthetic organic,,apabetalone,,False,False,False,False,False,False,False,False
+7409,ilomastat,Synthetic organic,,ilomastat,,False,False,False,False,False,False,False,False
+7495,apicidin,Natural product,,,,False,False,False,False,False,True,False,False
+7497,dacinostat,Synthetic organic,,dacinostat,,False,False,False,False,False,False,False,False
+7500,RGFP966,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7501,RGFP109,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7502,resminostat,Synthetic organic,,resminostat,,False,False,False,False,False,False,False,False
+7503,quisinostat,Synthetic organic,,quisinostat,,False,False,False,False,False,True,False,False
+7504,nexturastat A,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7505,scriptaid,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7509,MS436,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7511,(+)-JQ1,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7512,MS417,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7513,CPI-203,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7514,GW841819X,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7515,BzT-7,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7516,compound 4d [PMID: 21851057],Synthetic organic,,,,False,False,False,False,False,False,False,False
+7517,compound 9 [PMID: 23517011],Synthetic organic,,,,False,False,False,False,False,False,False,False
+7518,I-BET151,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7521,compound 36 [PMID: 24000170],Synthetic organic,,,,False,False,False,False,False,False,False,False
+7522,compound 38 [PMID: 24000170],Synthetic organic,,,,False,False,False,False,False,False,False,False
+7523,PFI-1,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7524,XD14,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7525,XD1,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7527,isoxazole azepine compound 3,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7528,"compound 15 [Hay <i>et al</i>., 2013]",Synthetic organic,,,,False,False,False,False,False,False,False,False
+7649,lucitanib,Synthetic organic,,lucitanib,,False,False,False,False,False,False,False,False
+7707,fexagratinib,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7744,RGB-286638,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7797,galunisertib,Synthetic organic,,galunisertib,,False,False,False,False,False,False,False,False
+7816,orantinib,Synthetic organic,,orantinib,,False,False,False,False,False,False,False,False
+7839,ilginatinib,Synthetic organic,,ilginatinib,,False,False,False,False,False,False,False,False
+7907,7-hydroxystaurosporine,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7909,gandotinib,Synthetic organic,,gandotinib,,False,False,False,False,True,False,False,False
+7954,BMS-911543,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7962,MK-2461,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7971,XL019,Synthetic organic,,,,False,False,False,False,False,False,False,False
+7972,WP1066,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8006,BX-795,Synthetic organic,,,,False,False,False,False,True,False,False,False
+8007,BX-912,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8014,laduviglusib,Synthetic organic,,laduviglusib,,False,False,False,False,False,False,False,False
+8075,LY2109761,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8079,HX 531,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8086,bimagrumab,Antibody,,bimagrumab,,False,False,False,False,False,False,False,False
+8104,LY2874455,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8114,compound 89S [PMID: 19115845],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8115,compound 2 [PMID: 22560567],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8120,compound 13d [PMID: 23639540],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8121,ML347,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8123,compound 1d [PMID: 21493067],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8136,compound 2 [PMID: 15546730],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8138,compound 2c [PMID: 24900538],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8144,compound 13r [PMID: 23639540],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8155,compound 13a [PMID: 23639540],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8171,compound 5b [PMID: 24900464],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8175,compound 8h [PMID: 22765894],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8183,PD166285,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8189,CEP-11981,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8194,compound 15b [PMID: 16539403],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8216,SB-431542,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8237,UNC1999,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8304,compound 7d [PMID: 25703523],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8309,decernotinib,Synthetic organic,,decernotinib,,False,False,False,False,True,False,False,False
+8364,itacitinib,Synthetic organic,,itacitinib,,False,False,False,False,True,False,False,False
+8365,pracinostat,Synthetic organic,,pracinostat,,False,False,False,False,False,False,False,False
+8366,abexinostat,Synthetic organic,,abexinostat,,False,False,False,False,False,False,False,False
+8367,tacedinaline,Synthetic organic,,tacedinaline,,False,False,False,False,False,False,False,False
+8453,tarextumab,Antibody,,tarextumab,,False,False,False,False,False,False,False,False
+8464,droxinostat,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8481,LDN-214117,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8639,compound 7r [PMID: 26080733],Synthetic organic,,,,False,False,False,False,False,False,False,False
+8862,BLU-9931,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8891,SGI-1027,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8894,CUDC-101,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8904,fluorobexarotene,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8905,PA452,Synthetic organic,,,,False,False,False,False,False,False,False,False
+8952,fimepinostat,Synthetic organic,,fimepinostat,,False,False,False,False,True,False,False,False
+8957,cerdulatinib,Synthetic organic,,cerdulatinib,,False,False,False,False,True,False,False,False
+9095,zotiraciclib,Synthetic organic,,zotiraciclib,,False,False,False,False,False,False,False,False
+9117,mivebresib,Synthetic organic,,mivebresib,,False,False,False,False,False,False,False,False
+9120,pelabresib,Synthetic organic,,pelabresib,,False,False,False,False,False,False,False,False
+9177,AC430,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9198,compound 4g [PMID: 2680437],Synthetic organic,,,,False,False,False,False,True,False,False,False
+9210,ulixertinib,Synthetic organic,,ulixertinib,,False,False,False,False,False,False,False,False
+9273,EPZ011989,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9285,PRN694,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9380,BIX02189,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9387,CEP-33779,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9392,HG-10-102-01,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9426,citarinostat,Synthetic organic,,citarinostat,,False,False,False,False,False,False,False,False
+9432,PF-06263276,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9520,N-methyl-2-pyrrolidone,Synthetic organic,NMP,,,False,False,False,False,True,False,False,False
+9600,mivavotinib,Synthetic organic,,mivavotinib,,False,False,False,False,True,False,False,False
+9663,KA1010,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9664,BML-281,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9696,oclacitinib,Synthetic organic,,oclacitinib,,False,False,False,False,True,False,False,False
+9697,solcitinib,Synthetic organic,,solcitinib,,False,False,False,False,True,False,False,False
+9702,tubastatin A,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9712,compound 5e [PMID: 28580438],Synthetic organic,,,,False,False,False,False,True,False,False,False
+9713,<i>H. polygyrus</i> TGF-&beta; mimic,Peptide,,,,False,False,False,False,True,False,False,False
+9785,derazantinib,Synthetic organic,,derazantinib,,False,False,False,False,False,False,False,False
+9787,zoligratinib,Synthetic organic,,zoligratinib,,False,False,False,False,False,False,False,False
+9788,PRN1371,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9789,rogaratinib,Synthetic organic,,rogaratinib,,False,False,False,False,False,False,False,False
+9803,SAR-20347,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9810,"compound 2f [Jiang <i>et al.</i>, 2018]",Synthetic organic,,,,False,False,False,False,False,False,False,False
+9811,GSK-3&beta; inhibitor 3 [PMID: 25845281],Synthetic organic,,,,False,False,False,False,False,False,False,False
+9862,poseltinib,Synthetic organic,,poseltinib,,False,False,False,False,True,False,False,False
+9881,EBI-2511,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9891,marbostat-100,Synthetic organic,,,,False,False,False,False,True,False,False,False
+9905,compound 8i [PMID: 22765894],Synthetic organic,,,,False,False,False,False,False,False,False,False
+9909,GDC-0623,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9910,CH4987655,Synthetic organic,,,,False,False,False,False,False,False,False,False
+9917,pexmetinib,Synthetic organic,,pexmetinib,,False,False,False,False,False,False,False,False
+9923,voruciclib,Synthetic organic,,voruciclib,,False,False,False,False,False,False,False,False
+9970,compound 11h [PMID: 29808961],Synthetic organic,,,,False,False,False,False,False,False,False,False
+9973,compound 27 [PMID: 29775310],Synthetic organic,,,,False,False,False,False,False,False,False,False
+9992,"compound 29 [Moslin <i>et al</i>., 2017]",Synthetic organic,,,,False,False,False,False,True,False,False,False
+10000,gusacitinib,Synthetic organic,,gusacitinib,,False,False,False,False,True,False,False,False
+10044,abivertinib,Synthetic organic,,abivertinib,,False,False,False,False,False,False,False,False
+10072,dual BRD4/PLK1 inhibitor 23,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10073,compound 6 [PMID: 30125504],Synthetic organic,,,,False,False,False,False,False,False,False,False
+10108,GSK2646264,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10139,STAT3 inhibitor 8q,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10147,JAK inhibitor 20a,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10148,JAK inhibitor 17b,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10156,JAK3 inhibitor 32,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10157,JAK3 inhibitor 34,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10186,"compound 28 [Heitel <i>et al</i>., 2019]",Synthetic organic,,,,False,False,False,False,False,False,False,False
+10220,fisogatinib,Synthetic organic,,fisogatinib,,False,False,False,False,False,False,False,False
+10326,GSA-10,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10332,MRT-92,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10333,taladegib,Synthetic organic,,taladegib,,False,False,False,False,False,False,False,False
+10347,K-80003,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10356,purmorphamine,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10361,RG-1530,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10387,TAK-632,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10458,izencitinib,Synthetic organic,,izencitinib,,False,False,False,False,True,False,False,False
+10459,brepocitinib,Synthetic organic,,brepocitinib,,False,False,False,False,True,False,False,False
+10490,SS-208,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10516,mevrometostat,Synthetic organic,,mevrometostat,,False,False,False,False,False,False,False,False
+10527,LASW1393,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10534,dBET6,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10549,compound 18e [PMID: 31670517],Synthetic organic,,,,False,False,False,False,True,False,False,False
+10563,MS432,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10564,ARV-771,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10606,compound 3 [PMID: 31804822],Synthetic organic,,,,False,False,False,False,False,False,False,False
+10631,lorpucitinib,Synthetic organic,,lorpucitinib,,False,False,False,False,False,False,False,False
+10632,itacnosertib,Synthetic organic,,itacnosertib,,False,False,False,False,False,False,False,False
+10662,BMS-986260,Synthetic organic,,,,False,False,False,False,True,False,False,False
+10671,MC2050,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10672,"compound 5 [Tomassi <i>et al</i>., 2020]",Synthetic organic,,,,False,False,False,False,False,False,False,False
+10673,RK-287107,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10674,NVP‐TNKS656,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10676,AZ1366,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10682,compound 8u [PMID: 31999451],Synthetic organic,,,,False,False,False,False,True,False,False,False
+10688,GNF4877,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10728,MZ1,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10743,NHWD-870,Synthetic organic,,,,False,False,False,False,False,False,False,False
+10947,NIK inhibitor 12f,Synthetic organic,,,,False,False,False,False,True,False,False,False
+11060,PF-956980,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11082,OM-1700,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11118,martinostat,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11120,ACY-738,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11166,GNF-6231,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11167,LGK974,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11168,ETC-1922159,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11178,BIIB068,Synthetic organic,,,,False,False,False,False,True,False,False,False
+11200,rineterkib,Synthetic organic,,rineterkib,,False,False,False,False,False,False,False,False
+11220,suprastat,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11278,bemarituzumab,Antibody,,bemarituzumab,,False,False,False,False,False,False,False,False
+11304,nezulcitinib,Synthetic organic,,nezulcitinib,,False,False,False,False,True,False,False,False
+11361,brontictuzumab,Antibody,,brontictuzumab,,False,False,False,False,False,False,False,False
+11362,IMR-1,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11407,compound 5 [PMID: 19338355],Synthetic organic,,,,False,False,False,False,False,False,False,False
+11411,edaxeterkib,Synthetic organic,,edaxeterkib,,False,False,False,False,False,False,False,False
+11412,elraglusib,Synthetic organic,,elraglusib,,False,False,False,False,False,False,False,False
+11425,TYK2 inhibitor 14l,Synthetic organic,,,,False,False,False,False,True,False,False,False
+11545,FGF-19,Peptide,,,,False,False,False,False,False,False,False,False
+11546,aldafermin,Peptide,,aldafermin,,False,False,False,False,False,False,False,False
+11548,compound 4-3 [PMID: 34027661],Synthetic organic,,,,False,False,False,False,False,False,False,False
+11565,compound 13ac [PMID: 33256400],Synthetic organic,,,,False,False,False,False,False,False,False,False
+11599,SD-91,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11600,compound 21 [PMID: 34141085],Synthetic organic,,,,False,False,False,False,False,False,False,False
+11613,ropsacitinib,Synthetic organic,,ropsacitinib,,False,False,False,False,False,False,False,False
+11619,toceranib,Synthetic organic,,toceranib,,False,False,False,False,False,False,False,False
+11622,alofanib,Synthetic organic,,alofanib,,False,False,False,False,False,False,False,False
+11674,tizaterkib,Synthetic organic,,tizaterkib,,False,False,False,False,False,False,False,False
+11679,zapnometinib,Synthetic organic,,zapnometinib,,False,False,False,False,False,False,False,False
+11690,GSK852,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11716,londamocitinib,Synthetic organic,,,,False,False,False,False,True,False,False,False
+11721,FGF-21,Peptide,,,,False,False,False,False,False,False,False,False
+11727,beroterkib,Synthetic organic,,beroterkib,,False,False,False,False,False,False,False,False
+11743,SU5402,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11750,GSK3685032,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11757,BMS-986158,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11779,AZ6102,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11866,amredobresib,Synthetic organic,,amredobresib,,False,False,False,False,False,False,False,False
+11875,fidrisertib,Synthetic organic,,fidrisertib,,False,False,False,False,False,False,False,False
+11881,povorcitinib,Synthetic organic,,povorcitinib,,False,False,False,False,True,False,False,False
+11883,safimaltib,Synthetic organic,,safimaltib,,False,False,False,False,False,False,False,False
+11887,tinengotinib,Synthetic organic,,tinengotinib,,False,False,False,False,False,False,False,False
+11888,zilurgisertib,Synthetic organic,,zilurgisertib,,False,False,False,False,False,False,False,False
+11893,compound 6 [PMID: 34333981],Synthetic organic,,,,False,False,False,False,False,False,False,False
+11895,compound 13 [PMID: 34333981],Synthetic organic,,,,False,False,False,False,False,False,False,False
+11934,ASP5878,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11940,MAP855,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11954,YCT-529,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11955,BMS-189532,Synthetic organic,,,,False,False,False,False,False,False,False,False
+11979,compound 6f [PMID: 35476936],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12019,GNF-1331,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12020,Wnt-C59,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12047,compound 11 [PMID: 35653642],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12048,compound 13 [PMID: 35653642],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12141,XY-06-007,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12143,WNY0824,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12155,zasocitinib,Synthetic organic,,zasocitinib,,False,False,False,False,True,False,False,False
+12171,compound 8l [PMID: 36053746],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12267,LLL12,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12268,TTI-101,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12310,SJ988497,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12313,compound 29 [PMID: 36356320],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12318,GDC-0214,Synthetic organic,,,,False,False,False,False,True,False,False,False
+12350,CEE321,Synthetic organic,,,,False,False,False,False,True,False,False,False
+12352,compound 15a [PMID: 36642961],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12353,SKLB-03220,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12370,lirafugratinib,Synthetic organic,,lirafugratinib,,False,False,False,False,False,False,False,False
+12377,emzeltrectinib,Synthetic organic,,emzeltrectinib,,False,False,False,False,False,False,False,False
+12384,rovadicitinib,Synthetic organic,,rovadicitinib,,False,False,False,False,False,False,False,False
+12409,AK-2292,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12485,"compound 7 [Nguyen <i>et al.</i>, 2023]",Synthetic organic,,,,False,False,False,False,False,False,False,False
+12609,compound 30 [PMID: 37057760],Synthetic organic,,,,False,False,False,False,False,False,False,False
+12611,basroparib,Synthetic organic,,basroparib,,False,False,False,False,False,False,False,False
+12615,tulmimetostat,Synthetic organic,,tulmimetostat,,False,False,False,False,False,False,False,False
+12621,WXFL10203614,Synthetic organic,,,,False,False,False,False,True,False,False,False
+12661,BI-847325,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12717,I-BET282,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12723,BMS-986202,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12792,KCL-286,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12804,J27644,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12869,irpagratinib,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12871,lepzacitinib,Synthetic organic,,,,False,False,False,False,True,False,False,False
+12872,nedometinib,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12874,resigratinib,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12915,SD-36,Synthetic organic,,,,False,False,False,False,False,False,False,False
+12932,compound 25ap [PMID: 37796543],Synthetic organic,,,,False,False,False,False,False,False,False,False
+13113,inhibitor M9 [PMID: 38236416],Synthetic organic,,,,False,False,False,False,True,False,False,False
+13145,rucaparib metabolite M324,Synthetic organic,,,,False,False,False,False,False,False,False,False
+13208,girocitinib,Synthetic organic,,girocitinib,,False,False,False,False,False,False,False,False
+13218,segigratinib,Synthetic organic,,segigratinib,,False,False,False,False,False,False,False,False
+13221,zemprocitinib,Synthetic organic,,zemprocitinib,,False,False,False,False,True,False,False,False
+13231,lirodegimod,Synthetic organic,,lirodegimod,,False,False,False,False,False,False,False,False
+13266,K02288,Synthetic organic,,,,False,False,False,False,False,False,False,False
+13289,CM-272,Synthetic organic,,,,False,False,False,False,False,False,False,False
+13291,ACT001,Synthetic organic,,,,False,False,False,False,False,False,False,False
+13292,compound 16 [PMID: 38526960],Synthetic organic,,,,False,False,False,False,False,False,False,False
+13352,Jagged2,Peptide,,,,False,False,False,False,False,False,False,False
+13369,KT-333,Synthetic organic,,,,False,False,False,False,False,False,False,False
+13411,PF-06648671,Synthetic organic,,,,False,False,False,False,False,False,False,False
+13429,TYK2 inhibitor 18 [WO2023227946],Synthetic organic,,,,False,False,False,False,False,False,False,False
+13487,cenacitinib,Synthetic organic,,cenacitinib,,False,False,False,False,False,False,False,False
+13494,fanregratinib,Synthetic organic,,fanregratinib,,False,False,False,False,False,False,False,False
+13747,lirucitinib,Synthetic organic,,lirucitinib,,False,False,False,False,False,False,False,False
+13752,tosposertib,Synthetic organic,,tosposertib,,False,False,False,False,False,False,False,False
+13774,gomisin N,Natural product,,,,False,False,False,False,False,False,False,False
+13809,dabogratinib,Synthetic organic,,dabogratinib,,False,False,False,False,False,False,False,False
+13823,TYD-68,Synthetic organic,,,,False,False,False,False,True,False,False,False
+13846,ontunisertib,Synthetic organic,,ontunisertib,,False,False,False,False,False,False,False,False
+13872,TEC4,Synthetic organic,,,,False,False,False,False,False,False,False,False
+14046,blovacitinib,Synthetic organic,,blovacitinib,,False,False,False,False,False,False,False,False
+14047,cadefrecitinib,Synthetic organic,,cadefrecitinib,,False,False,False,False,False,False,False,False
+14051,modzatinib,Synthetic organic,,modzatinib,,False,False,False,False,False,False,False,False
+14065,zavabresib,Synthetic organic,,zavabresib,,False,False,False,False,False,False,False,False
+14066,voderdeucitinib,Synthetic organic,,voderdeucitinib,,False,False,False,False,False,False,False,False
+14068,soficitinib,Synthetic organic,,soficitinib,,False,False,False,False,False,False,False,False
+14071,repibresib,Synthetic organic,,,,False,False,False,False,False,False,False,False
+14074,sonvuterkib,Synthetic organic,,sonvuterkib,,False,False,False,False,False,False,False,False
+14207,TYRA-200,Synthetic organic,,,,False,False,False,False,False,False,False,False
+14215,pegozafermin,Peptide,,,,False,False,False,False,False,False,False,False
+14246,YZ-35,Synthetic organic,,,,False,False,False,False,False,False,False,False
+14258,"compound 23f [Zhang <i>et al</i>., 2025]",Synthetic organic,,,,False,False,False,False,False,False,False,False
+14261,compound 11 [PMID: 41150938],Synthetic organic,,,,False,False,False,False,False,False,False,False
+14270,compound (&plusmn;)-2 [PMID: 41108282],Natural product,,,,False,False,False,False,False,False,False,False
+14330,domatinostat,Synthetic organic,,domatinostat,,False,False,False,False,False,False,False,False
+14360,nomelcitinib,Synthetic organic,,nomelcitinib,,False,False,False,False,True,False,False,False
+14364,risimtinib,Synthetic organic,,risimtinib,,False,False,False,False,False,False,False,False
+14366,vepugratinib,Synthetic organic,,vepugratinib,,False,False,False,False,False,False,False,False
+14367,vexicitinib,Synthetic organic,,vexicitinib,,False,False,False,False,True,False,False,False
+14419,SDC-1801,Synthetic organic,,,,False,False,False,False,True,False,False,False

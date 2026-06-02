@@ -1,0 +1,51 @@
+pathway,query_gene,target_id,target_name,target_abbreviation,target_type,family_ids,subunit_ids,complex_ids
+Wnt,GSK3B,2030,glycogen synthase kinase 3 beta,GSK3B,Enzyme,509,,
+Wnt,GSK3A,2029,glycogen synthase kinase 3 alpha,GSK3A,Enzyme,509,,
+Wnt,TNKS,3108,tankyrase,,Enzyme,883,,
+Wnt,TNKS2,3109,tankyrase 2,,Enzyme,883,,
+Wnt,PORCN,3145,porcupine O-acyltransferase,,Enzyme,1042,,
+TGFb_Activin_Nodal,TGFBR1,1788,transforming growth factor beta receptor 1,TGFBR1,CatalyticReceptor,318,,2585|2587
+TGFb_Activin_Nodal,TGFBR2,1795,transforming growth factor beta receptor 2,TGFBR2,CatalyticReceptor,319,,2585
+TGFb_Activin_Nodal,ACVR1B,1787,activin A receptor type 1B,ALK4,CatalyticReceptor,318,,2587|2588
+TGFb_Activin_Nodal,ACVR1C,1790,activin A receptor type 1C,ALK7,CatalyticReceptor,318,,2587|2588
+TGFb_Activin_Nodal,ACVR2A,1791,activin A receptor type 2A,ActR2,CatalyticReceptor,319,,2586|2587|2588
+TGFb_Activin_Nodal,ACVR2B,1792,activin A receptor type 2B,ActR2B,CatalyticReceptor,319,,2586|2587|2588
+BMP,BMPR1A,1786,bone morphogenetic protein receptor type IA,BMPR1A,CatalyticReceptor,318,,2586|2587|2589
+BMP,BMPR1B,1789,bone morphogenetic protein receptor type IB,BMPR1B,CatalyticReceptor,318,,2586|2587|2589
+BMP,BMPR2,1794,bone morphogenetic protein receptor type 2,BMPR2,CatalyticReceptor,319,,2586|2587
+BMP,ACVR1,1785,activin A receptor type 1,ALK2,CatalyticReceptor,318,,2586|2589
+FGF_MAPK,FGFR1,1808,fibroblast growth factor receptor 1,FGFR1,CatalyticReceptor,323,,
+FGF_MAPK,FGFR2,1809,fibroblast growth factor receptor 2,FGFR2,CatalyticReceptor,323,,
+FGF_MAPK,FGFR3,1810,fibroblast growth factor receptor 3,FGFR3,CatalyticReceptor,323,,
+FGF_MAPK,FGFR4,1811,fibroblast growth factor receptor 4,FGFR4,CatalyticReceptor,323,,
+FGF_MAPK,MAP2K1,2062,mitogen-activated protein kinase kinase 1,MEK1,Enzyme,623,,
+FGF_MAPK,MAP2K2,2063,mitogen-activated protein kinase kinase 2,MEK2,Enzyme,623,,
+FGF_MAPK,MAPK1,1495,mitogen-activated protein kinase 1,ERK2,Enzyme,514,,
+FGF_MAPK,MAPK3,1494,mitogen-activated protein kinase 3,ERK1,Enzyme,514,,
+Hedgehog,SMO,239,SMO,,GPCR,25,,
+Notch,NOTCH1,2861,notch receptor 1,,OtherProtein,914,,
+Notch,NOTCH2,2859,notch receptor 2,,OtherProtein,914,,
+Notch,NOTCH3,2860,notch receptor 3,,OtherProtein,914,,
+Notch,NOTCH4,2862,notch receptor 4,,OtherProtein,914,,
+Notch,ADAM10,1658,ADAM10,,Enzyme,739,,
+Notch,PSEN1,2402,presenilin 1,,Enzyme,727,,
+Retinoic_Acid,RARA,590,Retinoic acid receptor-&alpha;,,NHR,85,,
+Retinoic_Acid,RARB,591,Retinoic acid receptor-&beta;,,NHR,85,,
+Retinoic_Acid,RARG,592,Retinoic acid receptor-&gamma;,,NHR,85,,
+Retinoic_Acid,RXRA,610,Retinoid X receptor-&alpha;,,NHR,92,,
+Retinoic_Acid,RXRB,611,Retinoid X receptor-&beta;,,NHR,92,,
+Retinoic_Acid,RXRG,612,Retinoid X receptor-&gamma;,,NHR,92,,
+JAK_STAT,JAK1,2047,Janus kinase 1,JAK1,Enzyme,581,,
+JAK_STAT,JAK2,2048,Janus kinase 2,JAK2,Enzyme,581,,
+JAK_STAT,JAK3,2049,Janus kinase 3,JAK3,Enzyme,581,,
+JAK_STAT,TYK2,2269,tyrosine kinase 2,Tyk2,Enzyme,581,,
+JAK_STAT,STAT3,2994,signal transducer and activator of transcription 3,STAT3,OtherProtein,990,,
+JAK_STAT,STAT5A,3221,signal transducer and activator of transcription 5A,,OtherProtein,990,,
+Epigenetic,HDAC1,2658,histone deacetylase 1,,Enzyme,848,,
+Epigenetic,HDAC1,3072,Plasmodium falciparum histone deacetylase 1,PfHDAC1,OtherProtein,1059,,
+Epigenetic,HDAC2,2616,histone deacetylase 2,,Enzyme,848,,
+Epigenetic,HDAC3,2617,histone deacetylase 3,,Enzyme,848,,
+Epigenetic,DNMT1,2605,DNA methyltransferase 1,,Enzyme,843,,
+Epigenetic,DNMT3A,2750,DNA (cytosine-5-)-methyltransferase 3&alpha;,,Enzyme,843,,
+Epigenetic,EZH2,2654,enhancer of zeste 2 polycomb repressive complex 2 subunit,EZH2,Enzyme,871,,
+Epigenetic,BRD4,1945,bromodomain containing 4,BRD4,Enzyme,558,,
