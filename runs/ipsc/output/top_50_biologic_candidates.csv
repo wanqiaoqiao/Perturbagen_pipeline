@@ -1,0 +1,39 @@
+compound_key,canonical_name,synonyms,sources,source_ids,catalog_ids,inchikey,inchi,smiles,cas_number,perturbagen_type,targets,target_genes,pathways,mechanisms,actions,activity_types,activity_values,activity_units,assay_descriptions,molecular_weight,alogp,hba,hbd,vendor,library_ids,library_names,approved,max_phase,raw_record_count,target_relevance_score,potency_score,evidence_score,vendor_availability_score,identifier_quality_score,pathway_coverage_bonus,promiscuity_penalty,safety_or_assay_risk_penalty,modality,priority_score
+name:fgf 19,FGF-19,,IUPHAR/GtoPdb,11545,,,,,,Peptide,fibroblast growth factor receptor 4,FGFR4,FGF_MAPK,Agonist,Binding,pKd,9.0,,Binding is heparin dependent,,,,,,,,False,,1,34,20,6,0,8,2,0,0,biologic,70
+name:fgf 21,FGF-21,,IUPHAR/GtoPdb,11721,,,,,,Peptide,fibroblast growth factor receptor 1,FGFR1,FGF_MAPK,Agonist,Agonist,pEC50,8.4,,"Determined in rat L6 cells expressing human FGFR1c/&beta;-Klotho, measuring downstream ERK phosphorylation",,,,,,,,False,,1,34,20,6,0,8,2,0,0,biologic,70
+name:i h polygyrus i tgf beta mimic,<i>H. polygyrus</i> TGF-&beta; mimic,,IUPHAR/GtoPdb,9713,,,,,,Peptide,transforming growth factor beta receptor 1|transforming growth factor beta receptor 2,TGFBR1|TGFBR2,TGFb_Activin_Nodal,Agonist,Agonist,pKd,5.5|6.5,,Measured using a SPR assay and immobilised ligand.,,,,,,,,False,,2,40,10,6,0,8,2,0,0,biologic,66
+name:tgf beta 3,TGF&beta;3,,IUPHAR/GtoPdb,5062,,,,,,Peptide,transforming growth factor beta receptor 2,TGFBR2,TGFb_Activin_Nodal,Agonist,Agonist,pKd,6.5,,Using a SPR assay and immobilised ligand.,,,,,,,,False,,1,38,10,6,0,8,2,0,0,biologic,64
+name:bemarituzumab,bemarituzumab,,IUPHAR/GtoPdb,11278,,,,,,Antibody,fibroblast growth factor receptor 2,FGFR2,FGF_MAPK,Antibody,Binding,pKd,9.2,,Binding affinity to FGFR2a ECD by SPR.,,,,,,,,False,,1,26,20,6,0,8,2,0,0,biologic,62
+name:bimagrumab,bimagrumab,,IUPHAR/GtoPdb,8086,,,,,,Antibody,activin A receptor type 2A,ACVR2A,TGFb_Activin_Nodal,Antibody,Binding,pKd,9.4,,Binding affinity of clone MOR08159,,,,,,,,False,,1,26,20,6,0,8,2,0,0,biologic,62
+name:pegozafermin,pegozafermin,,IUPHAR/GtoPdb,14215,,,,,,Peptide,fibroblast growth factor receptor 1,FGFR1,FGF_MAPK,Agonist,Agonist,pEC50,9.2,,"Determined in rat L6 cells expressing human FGFR1c/&beta;-Klotho, measuring downstream ERK phosphorylation",,,,,,,,False,,1,26,20,6,0,8,2,0,0,biologic,62
+name:tarextumab,tarextumab,,IUPHAR/GtoPdb,8453,,,,,,Antibody,notch receptor 2|notch receptor 3,NOTCH2|NOTCH3,Notch,Antibody,Binding,pKd,10.0|9.9,,,,,,,,,,False,,2,26,20,6,0,8,2,0,0,biologic,62
+name:brontictuzumab,brontictuzumab,,IUPHAR/GtoPdb,11361,,,,,,Antibody,notch receptor 1,NOTCH1,Notch,Antibody,Binding,pKd,8.4,,,,,,,,,,False,,1,18,20,6,0,8,2,0,0,biologic,54
+name:aldafermin,aldafermin,,IUPHAR/GtoPdb,11546,,,,,,Peptide,fibroblast growth factor receptor 4,FGFR4,FGF_MAPK,Agonist,Binding,,,,,,,,,,,,False,,1,26,0,6,0,8,2,0,0,biologic,42
+name:jagged2,Jagged2,,IUPHAR/GtoPdb,13352,,,,,,Peptide,notch receptor 1,NOTCH1,Notch,Agonist,Agonist,,,,,,,,,,,,False,,1,18,0,6,0,8,2,0,0,biologic,34
+name:bfgf,BFGF,,LINCS/CMap,CMAP-L020,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,1,12,0,5,0,6,0,0,2,biologic,21
+name:bmp10,BMP10,,LINCS/CMap,BMP10|CMAP-CYT-SRP4581,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:bmp11,BMP11,,LINCS/CMap,BMP11|CMAP-CYT-SRP4576,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:bmp13,BMP13,,LINCS/CMap,BMP13|CMAP-CYT-SRP4639,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:bmp2,BMP2,,LINCS/CMap,BMP2|CGS001-650|CMAP-CYT-B3555|TRCN0000058193|TRCN0000058195|TRCN0000058196,,,,,,trt_lig|trt_sh|trt_sh.cgs,,,,,,,,,,,,,,,,,,,6,12,0,5,0,6,0,0,2,biologic,21
+name:bmp4,BMP4,,LINCS/CMap,BMP4|ccsbBroad304_05899|CGS001-652|CMAP-CYT-B2680|TRCN0000059143|TRCN0000059145|TRCN0000059146,,,,,,trt_lig|trt_oe|trt_sh|trt_sh.cgs,,,,,,,,,,,,,,,,,,,7,12,0,5,0,6,0,0,2,biologic,21
+name:bmp6,BMP6,,LINCS/CMap,BMP6|CMAP-CYT-B2805,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:bmp7,BMP7,,LINCS/CMap,BMP7|CMAP-CYT-B1434,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf1,FGF1,,LINCS/CMap,CMAP-CYT-SRP2091|CMAP-L111|FGF1,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,3,12,0,5,0,6,0,0,2,biologic,21
+name:fgf10,FGF10,,LINCS/CMap,CGS001-2255|CMAP-CYT-F8924|FGF10|TRCN0000058518|TRCN0000058519|TRCN0000058521,,,,,,trt_lig|trt_sh|trt_sh.cgs,,,,,,,,,,,,,,,,,,,6,12,0,5,0,6,0,0,2,biologic,21
+name:fgf16,FGF16,,LINCS/CMap,CMAP-CYT-SRP3038|FGF16,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf17,FGF17,,LINCS/CMap,CMAP-CYT-F7176|FGF17,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf18,FGF18,,LINCS/CMap,CMAP-CYT-SRP4082|FGF18,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf19,FGF19,,LINCS/CMap,CMAP-CYT-SRP4542|FGF19,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf2,FGF2,,LINCS/CMap,CGS001-2247|CMAP-CYT-SRP4037|FGF2|TRCN0000003330|TRCN0000355839|TRCN0000368438,,,,,,trt_lig|trt_sh|trt_sh.cgs,,,,,,,,,,,,,,,,,,,6,12,0,5,0,6,0,0,2,biologic,21
+name:fgf20,FGF20,,LINCS/CMap,CMAP-CYT-SRP4589|FGF20,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf21,FGF21,,LINCS/CMap,CMAP-CYT-SRP4066|FGF21,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf22,FGF22,,LINCS/CMap,CMAP-CYT-SRP4063|FGF22,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf23,FGF23,,LINCS/CMap,CMAP-CYT-SRP3039|FGF23,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf4,FGF4,,LINCS/CMap,CMAP-CYT-F8424|FGF4,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf5,FGF5,,LINCS/CMap,CMAP-CYT-F4537|FGF5,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf6,FGF6,,LINCS/CMap,CMAP-CYT-F4662|FGF6,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf7,FGF7,,LINCS/CMap,CMAP-CYT-SRP3100|FGF7,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf8,FGF8,,LINCS/CMap,CMAP-CYT-SRP4053|FGF8,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:fgf9,FGF9,,LINCS/CMap,ccsbBroad304_06209|CGS001-2254|CMAP-CYT-SRP3040|FGF9|TRCN0000058920|TRCN0000058921|TRCN0000058922,,,,,,trt_lig|trt_oe|trt_sh|trt_sh.cgs,,,,,,,,,,,,,,,,,,,7,12,0,5,0,6,0,0,2,biologic,21
+name:nrg1 beta,NRG1.beta,,LINCS/CMap,CMAP-CYT-377-HB-050|NRG1.beta,,,,,,trt_lig,,,,,,,,,,,,,,,,,,,2,12,0,5,0,6,0,0,2,biologic,21
+name:wnt1,WNT1,,LINCS/CMap,ccsbBroad304_01777|CGS001-7471|CMAP-CYT-SRP4754|TRCN0000010462|TRCN0000010463|TRCN0000039798|TRCN0000039799|TRCN0000039800|WNT1,,,,,,trt_lig|trt_oe|trt_sh|trt_sh.cgs,,,,,,,,,,,,,,,,,,,9,12,0,5,0,6,0,0,2,biologic,21

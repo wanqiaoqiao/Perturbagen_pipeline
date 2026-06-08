@@ -19,7 +19,10 @@ OUTPUT_DIR = ROOT / "output"
 PROCESSED_MASTER_TABLE = PROCESSED_DIR / "perturbagen_master_table.csv"
 OUTPUT_MASTER_TABLE = OUTPUT_DIR / "perturbagen_master_table.csv"
 SCREEN_READY_LIST = OUTPUT_DIR / "stem_cell_screen_ready_list.csv"
+SMALL_MOLECULE_SCREEN_READY = OUTPUT_DIR / "small_molecule_screen_ready_list.csv"
+BIOLOGIC_SCREEN_READY = OUTPUT_DIR / "biologic_screen_ready_list.csv"
 TOP_50_VALIDATION = OUTPUT_DIR / "top_50_validation_candidates.csv"
+TOP_50_BIOLOGICS = OUTPUT_DIR / "top_50_biologic_candidates.csv"
 TOP_200_SCREENING = OUTPUT_DIR / "top_200_screening_candidates.csv"
 PATHWAY_BALANCED_PANEL = OUTPUT_DIR / "pathway_balanced_candidate_panel.csv"
 
@@ -111,7 +114,8 @@ def score_target_relevance(row: pd.Series, target_config: dict) -> int:
     pathway_text = text_value(row, "pathway", "pathways")
     moa_text = text_value(row, "mode_of_action", "moa", "mechanism", "mechanisms", "actions")
     library_text = text_value(row, "library_name", "library_names")
-    combined_text = " ".join([target_text, pathway_text, moa_text, library_text])
+    name_text = text_value(row, "canonical_name", "compound_name", "synonyms")
+    combined_text = " ".join([name_text, target_text, pathway_text, moa_text, library_text])
 
     exact_gene_hits = sum(1 for gene in target_config["genes"] if has_word(target_gene_text, gene))
     pathway_hits = 0
@@ -128,6 +132,47 @@ def score_target_relevance(row: pd.Series, target_config: dict) -> int:
     score += min(pathway_hits * 4, 12)
     score += min(keyword_hits * 3, 12)
     return min(score, 30)
+
+
+def classify_modality(row: pd.Series) -> str:
+    perturbagen_type = text_value(row, "perturbagen_type").lower()
+    has_structure = bool(text_value(row, "smiles", "inchikey"))
+
+    if "trt_lig" in perturbagen_type or "antibody" in perturbagen_type or "peptide" in perturbagen_type:
+        return "biologic"
+    if "protein" in perturbagen_type and not has_structure:
+        return "biologic"
+    if any(term in perturbagen_type for term in ["trt_sh", "trt_oe", "trt_xpr", "ctl_vector"]):
+        return "genetic_perturbation"
+    if has_structure or any(
+        term in perturbagen_type
+        for term in ["small molecule", "synthetic organic", "trt_cp", "free base", "salt", "natural product"]
+    ):
+        return "small_molecule"
+    return "other"
+
+
+def score_biologic_target_relevance(row: pd.Series, target_config: dict) -> int:
+    name_text = text_value(row, "canonical_name", "compound_name", "synonyms")
+    target_gene_text = text_value(row, "target_gene", "target_genes")
+    target_text = text_value(row, "target", "targets")
+    pathway_text = text_value(row, "pathway", "pathways")
+    combined_text = " ".join([name_text, target_text, pathway_text, text_value(row, "mechanisms", "actions")])
+
+    exact_gene_hits = sum(1 for gene in target_config["genes"] if has_word(target_gene_text, gene))
+    pathway_hits = sum(
+        1
+        for pathway in target_config["pathways"]
+        if contains_term(pathway_text, pathway) or contains_term(pathway_text, pathway.replace("_", " "))
+    )
+    name_keyword_hits = sum(1 for keyword in target_config["keywords"] if contains_term(name_text, keyword))
+    evidence_keyword_hits = sum(1 for keyword in target_config["keywords"] if contains_term(combined_text, keyword))
+
+    score = min(exact_gene_hits * 8, 16)
+    score += min(pathway_hits * 6, 18)
+    score += min(name_keyword_hits * 8, 24)
+    score += min(evidence_keyword_hits * 4, 16)
+    return min(score, 40)
 
 
 def score_source_confidence(row: pd.Series) -> int:
@@ -221,6 +266,19 @@ def score_identifier_quality(row: pd.Series) -> int:
     return min(score, 8)
 
 
+def score_biologic_identifier_quality(row: pd.Series) -> int:
+    score = 0
+    if text_value(row, "canonical_name", "compound_name"):
+        score += 3
+    if text_value(row, "source_id", "source_ids"):
+        score += 2
+    if text_value(row, "target", "targets", "target_gene", "target_genes"):
+        score += 2
+    if text_value(row, "perturbagen_type"):
+        score += 1
+    return min(score, 8)
+
+
 def score_pathway_coverage(row: pd.Series, target_config: dict) -> int:
     pathway_text = text_value(row, "pathway", "pathways")
     hits = 0
@@ -270,19 +328,55 @@ def score_safety_or_assay_risk_penalty(row: pd.Series) -> int:
     return penalty
 
 
+def score_biologic_risk_penalty(row: pd.Series) -> int:
+    penalty = 0
+    if not text_value(row, "canonical_name", "compound_name"):
+        penalty += 8
+    if not text_value(row, "target", "targets", "target_gene", "target_genes"):
+        penalty += 2
+    if contains_term(text_value(row, "targets"), "Others"):
+        penalty += 2
+    return penalty
+
+
 def score_row_components(row: pd.Series, target_config: dict) -> dict[str, int]:
-    components = {
-        "target_relevance_score": score_target_relevance(row, target_config),
-        "potency_score": score_potency(row),
-        "evidence_score": score_source_confidence(row),
-        "vendor_availability_score": score_vendor_availability(row),
-        "identifier_quality_score": score_identifier_quality(row),
-        "pathway_coverage_bonus": score_pathway_coverage(row, target_config),
-        "promiscuity_penalty": score_promiscuity_penalty(row),
-        "safety_or_assay_risk_penalty": score_safety_or_assay_risk_penalty(row),
-    }
+    modality = classify_modality(row)
+    if modality == "biologic":
+        components = {
+            "target_relevance_score": score_biologic_target_relevance(row, target_config),
+            "potency_score": score_potency(row),
+            "evidence_score": score_source_confidence(row),
+            "vendor_availability_score": score_vendor_availability(row),
+            "identifier_quality_score": score_biologic_identifier_quality(row),
+            "pathway_coverage_bonus": score_pathway_coverage(row, target_config),
+            "promiscuity_penalty": 0,
+            "safety_or_assay_risk_penalty": score_biologic_risk_penalty(row),
+        }
+    elif modality in {"genetic_perturbation", "other"}:
+        components = {
+            "target_relevance_score": score_target_relevance(row, target_config),
+            "potency_score": 0,
+            "evidence_score": score_source_confidence(row),
+            "vendor_availability_score": 0,
+            "identifier_quality_score": score_biologic_identifier_quality(row),
+            "pathway_coverage_bonus": score_pathway_coverage(row, target_config),
+            "promiscuity_penalty": 0,
+            "safety_or_assay_risk_penalty": score_biologic_risk_penalty(row),
+        }
+    else:
+        components = {
+            "target_relevance_score": score_target_relevance(row, target_config),
+            "potency_score": score_potency(row),
+            "evidence_score": score_source_confidence(row),
+            "vendor_availability_score": score_vendor_availability(row),
+            "identifier_quality_score": score_identifier_quality(row),
+            "pathway_coverage_bonus": score_pathway_coverage(row, target_config),
+            "promiscuity_penalty": score_promiscuity_penalty(row),
+            "safety_or_assay_risk_penalty": score_safety_or_assay_risk_penalty(row),
+        }
     positive = sum(value for key, value in components.items() if not key.endswith("_penalty"))
     penalties = components["promiscuity_penalty"] + components["safety_or_assay_risk_penalty"]
+    components["modality"] = modality
     components["priority_score"] = max(0, positive - penalties)
     return components
 
@@ -321,12 +415,25 @@ def select_diverse(df: pd.DataFrame, n: int, similarity_cutoff: float = 0.85) ->
     return df.loc[selected_indices].copy()
 
 
-def build_screen_ready(master: pd.DataFrame) -> pd.DataFrame:
+def build_small_molecule_screen_ready(master: pd.DataFrame) -> pd.DataFrame:
+    master = master[master["modality"] == "small_molecule"]
     has_identity = master["identifier_quality_score"] >= 5
     has_relevance = master["target_relevance_score"] >= 8
     has_actionability = (master["vendor_availability_score"] >= 3) | (master["potency_score"] >= 10)
     is_high_enough = master["priority_score"] >= 20
     return master[has_identity & has_relevance & has_actionability & is_high_enough].copy()
+
+
+def build_biologic_screen_ready(master: pd.DataFrame, target_config: dict) -> pd.DataFrame:
+    master = master[master["modality"] == "biologic"]
+    has_identity = master["identifier_quality_score"] >= 5
+    has_relevance = master["target_relevance_score"] >= 8
+    has_evidence = master["evidence_score"] >= 5
+    is_high_enough = master["priority_score"] >= 15
+    genetic_type = master["perturbagen_type"].fillna("").str.contains(r"trt_sh|trt_oe|trt_xpr", case=False, regex=True)
+    configured_target_name = master["canonical_name"].fillna("").str.upper().isin(set(target_config["genes"]))
+    is_ligand_not_target_gene = ~(genetic_type & configured_target_name)
+    return master[has_identity & has_relevance & has_evidence & is_high_enough & is_ligand_not_target_gene].copy()
 
 
 def build_pathway_balanced_panel(candidates: pd.DataFrame, target_config: dict, per_pathway: int = 15) -> pd.DataFrame:
@@ -367,23 +474,35 @@ def main() -> None:
     )
     master.to_csv(OUTPUT_MASTER_TABLE, index=False)
 
-    screen_ready = build_screen_ready(master)
+    small_molecule_ready = build_small_molecule_screen_ready(master)
+    biologic_ready = build_biologic_screen_ready(master, target_config)
+    screen_ready = pd.concat([small_molecule_ready, biologic_ready], ignore_index=True).sort_values(
+        ["priority_score", "target_relevance_score"], ascending=[False, False]
+    )
     screen_ready.to_csv(SCREEN_READY_LIST, index=False)
+    small_molecule_ready.to_csv(SMALL_MOLECULE_SCREEN_READY, index=False)
+    biologic_ready.to_csv(BIOLOGIC_SCREEN_READY, index=False)
 
-    top_200 = screen_ready.head(200).copy()
+    top_200 = small_molecule_ready.head(200).copy()
     top_200.to_csv(TOP_200_SCREENING, index=False)
 
-    top_50 = select_diverse(screen_ready, 50, similarity_cutoff=0.85)
+    top_50 = select_diverse(small_molecule_ready, 50, similarity_cutoff=0.85)
     top_50.to_csv(TOP_50_VALIDATION, index=False)
 
-    pathway_panel = build_pathway_balanced_panel(screen_ready, target_config, per_pathway=15)
+    top_50_biologics = biologic_ready.head(50).copy()
+    top_50_biologics.to_csv(TOP_50_BIOLOGICS, index=False)
+
+    pathway_panel = build_pathway_balanced_panel(small_molecule_ready, target_config, per_pathway=15)
     pathway_panel.to_csv(PATHWAY_BALANCED_PANEL, index=False)
 
     print(f"Read {master_path}, rows={len(master)}")
     print(f"Wrote {OUTPUT_MASTER_TABLE}, rows={len(master)}")
     print(f"Wrote {SCREEN_READY_LIST}, rows={len(screen_ready)}")
+    print(f"Wrote {SMALL_MOLECULE_SCREEN_READY}, rows={len(small_molecule_ready)}")
+    print(f"Wrote {BIOLOGIC_SCREEN_READY}, rows={len(biologic_ready)}")
     print(f"Wrote {TOP_200_SCREENING}, rows={len(top_200)}")
     print(f"Wrote {TOP_50_VALIDATION}, rows={len(top_50)}")
+    print(f"Wrote {TOP_50_BIOLOGICS}, rows={len(top_50_biologics)}")
     print(f"Wrote {PATHWAY_BALANCED_PANEL}, rows={len(pathway_panel)}")
     print(f"Top priority score={master['priority_score'].max()}")
     print(

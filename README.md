@@ -22,7 +22,10 @@ perturbagen_pipeline/
   output/
     perturbagen_master_table.csv
     stem_cell_screen_ready_list.csv
+    small_molecule_screen_ready_list.csv
+    biologic_screen_ready_list.csv
     top_50_validation_candidates.csv
+    top_50_biologic_candidates.csv
     top_200_screening_candidates.csv
     pathway_balanced_candidate_panel.csv
   runs/
@@ -97,8 +100,11 @@ Refresh only target-dependent public sources, while reusing LINCS/vendor files:
 - `data/processed/perturbagen_source_records.csv`: unified source-level records
 - `data/processed/perturbagen_master_table.csv`: deduplicated master table before scoring
 - `output/perturbagen_master_table.csv`: scored master table
-- `output/stem_cell_screen_ready_list.csv`: filtered screen-ready candidates with full score components
+- `output/stem_cell_screen_ready_list.csv`: combined small-molecule and biologics screen-ready candidates
+- `output/small_molecule_screen_ready_list.csv`: chemistry-focused screen-ready candidates
+- `output/biologic_screen_ready_list.csv`: cytokine, protein, peptide, and antibody candidates
 - `output/top_50_validation_candidates.csv`: chemically diverse top candidates for first validation
+- `output/top_50_biologic_candidates.csv`: top biologics for separate experimental validation
 - `output/top_200_screening_candidates.csv`: broader pilot-screen shortlist
 - `output/pathway_balanced_candidate_panel.csv`: pathway-balanced panel, useful when each pathway needs representation
 
@@ -121,7 +127,10 @@ runs/
     output/
       perturbagen_master_table.csv
       stem_cell_screen_ready_list.csv
+      small_molecule_screen_ready_list.csv
+      biologic_screen_ready_list.csv
       top_50_validation_candidates.csv
+      top_50_biologic_candidates.csv
       top_200_screening_candidates.csv
       pathway_balanced_candidate_panel.csv
 ```
@@ -140,6 +149,15 @@ This means changing `targets.yml` for a new cell type and rerunning the pipeline
 ## Scoring
 
 `04_score_for_ipsc.py` adds component scores and a final `priority_score`.
+
+Before scoring, each record receives a `modality`:
+
+- `small_molecule`: records with a chemical structure or small-molecule-like source/type annotation
+- `biologic`: cytokines, growth factors, proteins, peptides, antibodies, and LINCS `trt_lig` records
+- `genetic_perturbation`: LINCS knockdown, overexpression, and expression perturbations
+- `other`: records that cannot be confidently assigned
+
+Small molecules and biologics are ranked separately because biologics should not be penalized for missing SMILES or InChIKey. Genetic perturbations remain in the master table but are excluded from molecule/biologic validation shortlists.
 
 Positive components:
 
@@ -229,6 +247,26 @@ priority_score =
 - missing target annotation: `-3`
 - vague target label such as `Others`: `-2`
 
+### Biologics Scoring
+
+Biologics use a separate policy:
+
+- ligand/cytokine name matches against configured pathway keywords receive strong relevance credit
+- receptor target, target-gene, pathway, and mechanism annotations add relevance evidence
+- IUPHAR/GtoPdb, LINCS ligand, ChEMBL, and vendor evidence contribute source confidence
+- compound/ligand name, source ID, biologic type, and target annotation contribute identifier quality
+- missing SMILES and InChIKey do not cause a penalty
+- missing biologic name or target annotation can still cause a penalty
+
+Biologic target relevance is capped at `40`:
+
+- configured target-gene hits: `8` points each, capped at `16`
+- configured pathway matches: `6` points each, capped at `18`
+- keyword matches in the ligand/cytokine name: `8` points each, capped at `24`
+- keyword matches across all biologic evidence: `4` points each, capped at `16`
+
+Mixed LINCS records whose names are configured target genes and also contain genetic-perturbation annotations are excluded from the biologics shortlist. This reduces the chance of treating receptor overexpression/knockdown records as cytokine reagents.
+
 ### Screen-Ready Filter
 
 `stem_cell_screen_ready_list.csv` is no longer every molecule. It keeps candidates that are identifiable, target-relevant, actionable by vendor or potency evidence, and above the minimum priority threshold.
@@ -240,11 +278,20 @@ Current filter:
 - `vendor_availability_score >= 3` or `potency_score >= 10`
 - `priority_score >= 20`
 
+Biologics screen-ready filter:
+
+- `modality == biologic`
+- `identifier_quality_score >= 5`
+- `target_relevance_score >= 8`
+- `evidence_score >= 5`
+- `priority_score >= 15`
+
 ### Candidate Panels
 
 Use the shortlists this way:
 
 - Start with `top_50_validation_candidates.csv` for focused experimental validation.
+- Use `top_50_biologic_candidates.csv` to evaluate cytokines, growth factors, peptides, proteins, and antibodies separately.
 - Use `pathway_balanced_candidate_panel.csv` when the experiment should cover every configured pathway.
 - Use `top_200_screening_candidates.csv` for a broader pilot screen.
 - Use `perturbagen_master_table.csv` as the full scored reference table.
